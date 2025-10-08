@@ -14,7 +14,7 @@ I built this portfolio using **React**, **HTML**, **CSS**, and **JavaScript**, w
   - 👨‍💻 **About Me**
   - 🛠 **Skills**
   - 📂 **Projects**
-  - ✉️ **Contact Form**
+  - ✉️ **Contact section**
 
 - 🧰 **Reusable Components** — Easy to update or extend with new content  
 - ⚡ **Fast Performance** — No unnecessary libraries, just clean code
